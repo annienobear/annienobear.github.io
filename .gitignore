@@ -5,3 +5,6 @@
 .idea
 _site
 Gemfile.lock
+
+# built by CI from static/bubu-plans/
+/public/bubu-plans/
