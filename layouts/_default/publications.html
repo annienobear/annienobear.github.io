@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ $pubs := .Site.Data.publications.publications }}
+<div class="posts-list">
+  {{ range $pubs }}
+  {{ partial "pub-entry.html" . }}
+  {{ end }}
+</div>
+{{ end }}

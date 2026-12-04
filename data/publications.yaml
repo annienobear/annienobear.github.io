@@ -1,7 +1,34 @@
 publications:
+  - title: "\"It's like a pet...but my pet doesn't collect data about me\": Multi-person Households' Privacy Design Preferences for Household Robots"
+    url: "https://arxiv.org/abs/2602.16975"
+    authors: [ "Jennica Li", "Shirley Zhang", "Dakota Sullivan", "Bengisu Cagiltay", "Heather Kirkorian", "Bilge Mutlu", "Kassem Fawaz" ]
+    venue: "ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027)"
+    year: 2027
+    selected: true
+    description: "We ran design sessions with 15 multi-user households to learn their privacy concerns about a GenAI-powered household robot and the features they want in a privacy-aware robot. Some features would need the robot to judge how sensitive information is and share it only with the right person, but households disagreed on whether the robot should make those calls on its own."
+    links:
+      paper: "https://arxiv.org/abs/2602.16975"
+
+  - title: "\"I Feel Like AI Is Just Everywhere\": A Longitudinal Qualitative Study on Parents' Perceptions, Use, and Mediation of GenAI"
+    authors: [ "Jennica Li*", "Shirley Zhang*", "Dakota Sullivan", "Bilge Mutlu", "Heather Kirkorian", "Kassem Fawaz" ]
+    venue: "CHI 2027 (accepted with minor revisions)"
+    year: 2027
+    selected: true
+    description: "We went back to the families from our earlier ChatGPT study two years later. Most parents used GenAI more and named more risks to their children, yet none had adopted a mediation strategy they had not used before. Instead, they looked to schools, GenAI companies and governments to protect their children."
+
+  - title: "Exploring Families' Use and Mediation of Generative AI: A Multi-User Perspective"
+    url: "https://arxiv.org/abs/2504.09004"
+    authors: [ "Shirley Zhang", "Dakota Sullivan", "Jennica Li", "Bengisu Cagiltay", "Bilge Mutlu", "Heather Kirkorian", "Kassem Fawaz" ]
+    venue: "ArXiv"
+    year: 2025
+    description: "Interviews with 12 families who share one ChatGPT account. We extend the Uses and Gratifications framework to family GenAI use and propose a model of how parents mediate their children's use."
+    links:
+      paper: "https://arxiv.org/abs/2504.09004"
+
   - title: "Benchmarking LLM Privacy Recognition for Social Robot Decision Making"
     url: "https://arxiv.org/abs/2507.16124"
     venue: "ArXiv"
+    selected: true
     authors: [ "Dakota Sullivan*", "Shirley Zhang*", "Jennica Li", "Heather Kirkorian", "Bilge Mutlu", "Kassem Fawaz" ]
     year: 2025
     description: " In this work, we present a set of privacy-relevant scenarios developed using the Contextual Integrity (CI) framework. We first surveyed users' privacy preferences regarding in-home robot behaviors and then examined how their privacy orientations affected their choices of these behaviors (N = 450). We then provided the same set of scenarios and questions to state-of-the-art LLMs (N = 10) and found that the agreement between humans and LLMs was generally low. To further investigate the capabilities of LLMs as potential privacy controllers, we implemented four additional prompting strategies and compared their results. We discuss the performance of the evaluated models as well as the implications and potential of AI privacy awareness in human-robot interaction."
@@ -10,6 +37,7 @@ publications:
     authors: ["Asmit Nayak", "Yash Wani*", "Shirley Zhang*", "Rishabh Khandelwal", "Kassem Fawaz" ]
     venue: "Proceedings of the 2025 on ACM SIGSAC Conference on Computer and Communications Security)"
     year: 2025
+    selected: true
     award: "Distinguished Paper Award - ACM CCS 2025"
     description: "We implement AutoBot, across three downstream applications targeting different web stakeholders: (1) a local browser extension providing users with real-time feedback, (2) a Lighthouse audit to inform developers of potential deceptive patterns on their sites, and (3) as a measurement tool designed for researchers and regulators. "
     links:
@@ -21,6 +49,7 @@ publications:
     authors: [ "Shirley Zhang", "Paul Chung", "Jacob Vervelde", "Nishant Korapati", "Rahul Chatterjee", "Kassem Fawaz" ]
     venue: "in Proceedings of the 2025 USENIX Security"
     year: 2025
+    selected: true
     description: "This paper systematically explores the potential of automation apps to be used for surveillance and harassment in IPV scenarios. "
     links:
 #      paper: "/abusability-ipv/"
@@ -32,6 +61,7 @@ publications:
     authors: ["Shirley Zhang", "Jennica Li", "Bengisu Cagiltay", "Heather Kirkorian", "Bilge Mutlu", "Kassem Fawaz"]
     venue: "Family Relations."
     year: 2025
+    selected: true
     description: "This Emerging Ideas report explores families’ (parents and their children) uses and gratification for ChatGPT."
     links:
       paper: "https://onlinelibrary.wiley.com/doi/epdf/10.1111/fare.13171"
@@ -56,7 +86,7 @@ publications:
 
 # ------------- POSTERS -------------
   - title: "Exploring Differences Between Parents' Perceptions and Mediation of ChatGPT and Social Media. [Poster Presentation]"
-    authors: [ "Jennica Li", "Bengisu Cagiltay", "Shirley Zhang", "Dakota Sullivan", "Heather Kirkorian", "Bilge, Mutlu", "Kassem Fawaz"]
+    authors: [ "Jennica Li", "Bengisu Cagiltay", "Shirley Zhang", "Dakota Sullivan", "Heather Kirkorian", "Bilge Mutlu", "Kassem Fawaz"]
     venue: "Digital Media and Developing Minds International Scientific Congress, Washington, D.C"
     year: 2025
 #    description: "This Emerging Ideas report explores families’ (parents and their children) uses and gratification for ChatGPT."

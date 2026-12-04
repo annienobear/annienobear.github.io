@@ -4,7 +4,7 @@ draft = false
 title = 'About'
 +++
 
-I'm a Computer Science Ph.D. student at the University of Wisconsin–Madison, working with Prof. [Kassem Fawaz](https://kassemfawaz.com/) in the [Wisconsin Privacy and Security Group](https://wiscprivacy.com/).
+I'm a Computer Science Ph.D. candidate at the University of Wisconsin–Madison, working with Prof. [Kassem Fawaz](https://kassemfawaz.com/) in the [Wisconsin Privacy and Security Group](https://wiscprivacy.com/).
 
 My work sits between technical HCI, privacy, and AI-driven robotics. I'm interested in systems that more than one person uses, where a single set of privacy settings almost never fits everyone in the room. I lean on interviews and user studies about as much as on building things.
 
@@ -16,11 +16,11 @@ Homes are a hard case. One account, one shared tablet, now a robot that moves fr
 
 The work has gone in three directions so far.
 
-I study how families actually use and mediate GenAI. That started with interviews of 12 households sharing a single ChatGPT login ([Family Relations 2025](https://onlinelibrary.wiley.com/doi/epdf/10.1111/fare.13171), [arXiv:2504.09004](https://arxiv.org/abs/2504.09004)).
+I study how families actually use and mediate GenAI. That started with interviews of 12 households sharing a single ChatGPT login ([Family Relations 2025](https://onlinelibrary.wiley.com/doi/epdf/10.1111/fare.13171), [arXiv:2504.09004](https://arxiv.org/abs/2504.09004)). Two years later we went back to the same families. Parents used GenAI more and named more risks, but none had changed how they mediate their children's use (CHI 2027). For household robots, we ran design sessions with 15 multi-user households to learn what a privacy-aware robot should do ([HRI 2027](https://arxiv.org/abs/2602.16975)).
 
 I test how well the models do on their own. Working from Contextual Integrity, 450 people answered scenarios about an in-home robot to set a human baseline, and ten LLMs then answered the same ones ([arXiv:2507.16124](https://arxiv.org/abs/2507.16124)). They are not ready to decide for anyone, though they improve a lot once a person is in the loop.
 
-And I build what follows from that result. One detector read 12,962 public automation recipes and found 1,014 that could be turned into tools for surveillance or harassment ([USENIX Security 2025](/abusability-ipv/)). A robot that makes privacy calls on its own is the part I am still working toward.
+And I build what follows from that result. One detector read 12,962 public automation recipes and found 1,014 that could be turned into tools for surveillance or harassment ([USENIX Security 2025](/abusability-ipv/)). Another, AutoBot, finds deceptive design patterns on websites ([CCS 2025, Distinguished Paper](https://wiscprivacy.com/deceptive-patterns/)). A robot that makes privacy calls on its own is the part I am still working toward.
 
 ## Talks and coverage
 
