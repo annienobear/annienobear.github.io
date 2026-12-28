@@ -1,0 +1,18 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ $pubs := .Site.Data.publications.publications }}
+{{ range $s := slice
+  (dict "id" "conference" "name" "Peer-reviewed conference and journal papers")
+  (dict "id" "preprint" "name" "Preprints")
+  (dict "id" "workshop" "name" "Workshop papers and posters") }}
+{{ with where $pubs "section" $s.id }}
+<h2>{{ $s.name }}</h2>
+<div class="posts-list">
+  {{ range . }}
+  {{ partial "pub-entry.html" . }}
+  {{ end }}
+</div>
+{{ end }}
+{{ end }}
+{{ end }}

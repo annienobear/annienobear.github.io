@@ -1,0 +1,38 @@
+{{/* One publication entry, shared by the homepage and /publications/. */}}
+<div class="post">
+  <div class="date">{{ .year }}</div>
+  <h3 class="pub-title">
+    {{/* Prefer .url, then links.project, then links.paper */}}
+    {{ $href := .url }}
+    {{ if not $href }}
+      {{ with .links }}
+        {{ $href = or (index . "project") (index . "paper") }}
+      {{ end }}
+    {{ end }}
+    {{ if $href }}
+      <a href="{{ $href | safeURL }}" target="_blank" rel="noopener" title="{{ .title }}">{{ .title }}</a>
+    {{ else }}
+      {{ .title }}
+    {{ end }}
+  </h3>
+    {{ if .award }}
+        <div class="award-badge">
+          {{ .award }}
+        </div>
+      {{ end }}
+
+  <div class="authors" style="font-style: italic; color:#888; margin:4px 0;">
+    {{ range $i, $a := .authors }}{{ if gt $i 0 }}, {{ end }}{{ if in (slice "Shirley Zhang" "Shirley Zhang*" "Hailun Zhang") $a }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}
+  </div>
+
+  {{ if .venue }}<div class="venue" style="color:#666; font-size:.9em; margin:4px 0;">{{ .venue }}</div>{{ end }}
+  {{ if .description }}<div class="desc" style="margin:8px 0;">{{ .description }}</div>{{ end }}
+
+  {{ if .links }}
+    <div class="link-badges" style="margin:18px 0;">
+      {{ range $type, $url := .links }}
+        <a href="{{ $url | safeURL }}" target="_blank" rel="noopener" class="badge">[{{ upper $type }}]</a>
+      {{ end }}
+    </div>
+  {{ end }}
+</div>

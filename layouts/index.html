@@ -53,7 +53,7 @@
           <div class="col-left">
             <h1>About</h1>
             <p>
-            I'm a Computer Science graduate student at the University of Wisconsin-Madison, advised by Prof. Kassem Fawaz. My research interests focus on usable security and privacy. I build systems to address the S&amp;P issues in interpersonal relationships.
+            I'm a Computer Science PhD candidate at the University of Wisconsin-Madison, advised by Prof. Kassem Fawaz. My research sits between technical HCI, privacy, and AI-driven robotics. I build systems for places that several people share, like a home with one robot or one ChatGPT account, where people expect different things about privacy.
             <a href="/about/">More about me &rarr;</a>
             </p>
           </div>
@@ -141,50 +141,15 @@
         <div class="two-col">
           <!-- LEFT: Selected Publications -->
           <div class="col-left">
-            <h1>Selected Publications</h1>
+            <h1>Publications</h1>
 
             {{ if $selected }}
             <div class="posts-list">
               {{ range $selected }}
-              <div class="post">
-                <div class="date">{{ .year }}</div>
-                <h3 class="pub-title">
-                  {{/* Prefer .url, then links.project, then links.paper */}}
-                  {{ $href := .url }}
-                  {{ if not $href }}
-                    {{ with .links }}
-                      {{ $href = or (index . "project") (index . "paper") }}
-                    {{ end }}
-                  {{ end }}
-                  {{ if $href }}
-                    <a href="{{ $href | safeURL }}" target="_blank" rel="noopener" title="{{ .title }}">{{ .title }}</a>
-                  {{ else }}
-                    {{ .title }}
-                  {{ end }}
-                </h3>
-                  {{ if .award }}
-                      <div class="award-badge">
-                        {{ .award }}
-                      </div>
-                    {{ end }}
-
-                <div class="authors" style="font-style: italic; color:#888; margin:4px 0;">
-                  {{ range $i, $a := .authors }}{{ if gt $i 0 }}, {{ end }}{{ if or (eq $a "Shirley Zhang") (eq $a "Shirley Zhang*") }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}
-                </div>
-
-                {{ if .venue }}<div class="venue" style="color:#666; font-size:.9em; margin:4px 0;">{{ .venue }}</div>{{ end }}
-                {{ if .description }}<div class="desc" style="margin:8px 0;">{{ .description }}</div>{{ end }}
-
-                {{ if .links }}
-                  <div class="link-badges" style="margin:18px 0;">
-                    {{ range $type, $url := .links }}
-                      <a href="{{ $url | safeURL }}" target="_blank" rel="noopener" class="badge">[{{ upper $type }}]</a>
-                    {{ end }}
-                  </div>
-                {{ end }}
-              </div>
+              {{ partial "pub-entry.html" . }}
               {{ end }}
             </div>
+            <p>* Equal contribution. <a href="/publications/">All publications &rarr;</a></p>
             {{ else }}
               <p>No publications found.</p>
             {{ end }}

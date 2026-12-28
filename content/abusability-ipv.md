@@ -15,7 +15,7 @@ permalink: "/abusability-ipv/"
 
 [//]: # (# Abusability of Automation Apps in Intimate Partner Violence)
 
-*Proceedings of the 2025 USENIX Security (To appear).*
+*34th USENIX Security Symposium (USENIX Security 25), pp. 41-60.*
 
 > **TL;DR –** We show how seemingly benign automation apps can be weaponized by abusers to surveil and harass intimate partners, and we design a large language model based detector to examine the malicious automation recipes.
 

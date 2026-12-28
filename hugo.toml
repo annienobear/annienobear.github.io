@@ -7,7 +7,7 @@ title = 'Shirley (Hailun) Zhang | 张海伦'
 
 [params]
   author = ['Shirley Zhang','Shirley Zhang*']
-  description = 'Shirley (Hailun) Zhang — Computer Science PhD student at UW-Madison working on usable security and privacy in multi-user settings.'
+  description = 'Shirley (Hailun) Zhang — Computer Science PhD candidate at UW-Madison working on technical HCI, privacy, and AI-driven robotics in multi-user settings.'
 #  custom_css = ["css/custom.css"]
 
 [menu]
@@ -21,6 +21,11 @@ title = 'Shirley (Hailun) Zhang | 张海伦'
     name = "About"
     url = "/about/"
     weight = 15
+  [[menu.main]]
+    identifier = "publications"
+    name = "Publications"
+    url = "/publications/"
+    weight = 17
   [[menu.main]]
     identifier = "posts"
     name = "Posts"

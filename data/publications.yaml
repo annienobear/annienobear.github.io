@@ -1,14 +1,36 @@
+# section: conference | preprint | workshop  -> heading on /publications/
+# selected: true                             -> also shown on the homepage
 publications:
-  - title: "Benchmarking LLM Privacy Recognition for Social Robot Decision Making"
+
+# ------------- PEER-REVIEWED CONFERENCE AND JOURNAL PAPERS -------------
+  - title: "Exploring LLM Privacy Decision Making in the Context of Household Human-Robot Interaction"
+    section: conference
+    selected: true
     url: "https://arxiv.org/abs/2507.16124"
-    venue: "ArXiv"
     authors: [ "Dakota Sullivan*", "Shirley Zhang*", "Jennica Li", "Heather Kirkorian", "Bilge Mutlu", "Kassem Fawaz" ]
-    year: 2025
-    description: " In this work, we present a set of privacy-relevant scenarios developed using the Contextual Integrity (CI) framework. We first surveyed users' privacy preferences regarding in-home robot behaviors and then examined how their privacy orientations affected their choices of these behaviors (N = 450). We then provided the same set of scenarios and questions to state-of-the-art LLMs (N = 10) and found that the agreement between humans and LLMs was generally low. To further investigate the capabilities of LLMs as potential privacy controllers, we implemented four additional prompting strategies and compared their results. We discuss the performance of the evaluated models as well as the implications and potential of AI privacy awareness in human-robot interaction."
-  - title: "Automatically Detecting Online Deceptive Patterns "
+    venue: "To appear in Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27)"
+    year: 2027
+    description: "In this work, we present a set of privacy-relevant scenarios developed using the Contextual Integrity (CI) framework. We first surveyed users' privacy preferences regarding in-home robot behaviors and then examined how their privacy orientations affected their choices of these behaviors (N = 450). We then provided the same set of scenarios and questions to state-of-the-art LLMs (N = 10) and found that the agreement between humans and LLMs was generally low. To further investigate the capabilities of LLMs as potential privacy controllers, we implemented four additional prompting strategies and compared their results. We discuss the performance of the evaluated models as well as the implications and potential of AI privacy awareness in human-robot interaction. The arXiv preprint has an earlier title, \"Benchmarking LLM Privacy Recognition for Social Robot Decision Making\"."
+    links:
+      preprint: "https://arxiv.org/abs/2507.16124"
+
+  - title: "\"It's like a pet... but my pet doesn't collect data about me\": Multi-person Households' Privacy Design Preferences for Household Robots"
+    section: conference
+    selected: true
+    url: "https://arxiv.org/abs/2602.16975"
+    authors: [ "Jennica Li", "Shirley Zhang", "Dakota Sullivan", "Bengisu Cagiltay", "Heather Kirkorian", "Bilge Mutlu", "Kassem Fawaz" ]
+    venue: "To appear in Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction (HRI '27)"
+    year: 2027
+    description: "We ran in-person design sessions with 15 households to learn how they would design a privacy-aware household robot. Participants did not trust robots or their manufacturers to respect everyone's privacy. Their designs gave them authority over their own data, controls and notifications that are easy to reach, and settings that fit each person and can change over time."
+    links:
+      preprint: "https://arxiv.org/abs/2602.16975"
+
+  - title: "Automatically Detecting Online Deceptive Patterns"
+    section: conference
+    selected: true
     url: "https://wiscprivacy.com/deceptive-patterns/"
     authors: ["Asmit Nayak", "Yash Wani*", "Shirley Zhang*", "Rishabh Khandelwal", "Kassem Fawaz" ]
-    venue: "Proceedings of the 2025 on ACM SIGSAC Conference on Computer and Communications Security)"
+    venue: "Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security (CCS '25), pp. 96-110"
     year: 2025
     award: "Distinguished Paper Award - ACM CCS 2025"
     description: "We implement AutoBot, across three downstream applications targeting different web stakeholders: (1) a local browser extension providing users with real-time feedback, (2) a Lighthouse audit to inform developers of potential deceptive patterns on their sites, and (3) as a measurement tool designed for researchers and regulators. "
@@ -17,9 +39,11 @@ publications:
       paper:  "/pdfs/3719027.3765191.pdf"
 
   - title: "Abusability of Automation Apps in Intimate Partner Violence"
+    section: conference
+    selected: true
     url: "https://wiscprivacy.com/publication/abusability-ipv/"
     authors: [ "Shirley Zhang", "Paul Chung", "Jacob Vervelde", "Nishant Korapati", "Rahul Chatterjee", "Kassem Fawaz" ]
-    venue: "in Proceedings of the 2025 USENIX Security"
+    venue: "34th USENIX Security Symposium (USENIX Security 25), pp. 41-60"
     year: 2025
     description: "This paper systematically explores the potential of automation apps to be used for surveillance and harassment in IPV scenarios. "
     links:
@@ -27,10 +51,21 @@ publications:
       project: "https://wiscprivacy.com/publication/abusability-ipv/"
       paper:  "/pdfs/Automate_in_IPV.pdf"
 
+  - title: "\"Impressively Scary:\" Exploring User Perceptions and Reactions to Unraveling Machine Learning Models in Social Media Applications"
+    section: conference
+    selected: true
+    authors: [ "Jack West", "Bengisu Cagiltay", "Shirley Zhang",  "Jingjie Li",  "Kassem Fawaz", "Suman Banerjee" ]
+    venue: "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI '25), pp. 1-21"
+    year: 2025
+    description: "We conducted user studies (N=21) and found that participants were unaware to both what the models output and when the models were used in Instagram and TikTok, two major social media platforms. In response to being exposed to the models’ functionality, we observed long term behavior changes in 8 participants. Our analysis uncovers the challenges and opportunities in providing transparency for machine learning models that interact with local user data."
+    links:
+      paper: "https://dl.acm.org/doi/10.1145/3706598.3713256"
 
   - title: "A Qualitative Exploration of Parents and Their Children's Uses and Gratifications of ChatGPT"
+    section: conference
+    selected: true
     authors: ["Shirley Zhang", "Jennica Li", "Bengisu Cagiltay", "Heather Kirkorian", "Bilge Mutlu", "Kassem Fawaz"]
-    venue: "Family Relations."
+    venue: "Family Relations, 74(3), 1056-1071"
     year: 2025
     description: "This Emerging Ideas report explores families’ (parents and their children) uses and gratification for ChatGPT."
     links:
@@ -38,40 +73,39 @@ publications:
 #      code: "https://github.com/example/repo"
 #      slides: "https://example.com/slides.pdf"
 
-  - title: "'Impressively Scary': Exploring User Perceptions and Reactions to Unraveling Machine Learning Models in Social Media Applications"
-    authors: [ "Jack West", "Bengisu Cagiltay", "Shirley Zhang",  "Jingjie Li",  "Kassem Fawaz", "Suman Banerjee" ]
-    venue: "CHI '25: Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems"
+  - title: "Zipper: Latency-Tolerant Optimizations for High-Performance Buses"
+    section: conference
+    authors: ["Shibo Chen", "Hailun Zhang", "Todd Austin"]
+    venue: "Proceedings of the 30th Asia and South Pacific Design Automation Conference (ASPDAC '25), pp. 567-574"
     year: 2025
-    description: "We conducted user studies (N=21) and found that participants were unaware to both what the models output and when the models were used in Instagram and TikTok, two major social media platforms. In response to being exposed to the models’ functionality, we observed long term behavior changes in 8 participants. Our analysis uncovers the challenges and opportunities in providing transparency for machine learning models that interact with local user data."
+    description: "As heterogeneous designs take over the world of hardware designs, the data bus plays a vital role in interconnecting hosts and accelerators. While past works have emphasized increasing communication bandwidth for data-hungry workloads, this work focuses on optimizing latency for latency-sensitive acceleration applications."
     links:
-      paper: "https://dl.acm.org/doi/10.1145/3706598.3713256"
+      paper: "https://dl.acm.org/doi/10.1145/3658617.3697546"
+#      slides: "https://example.com/slides2.pdf"
 
-  - title: "Is Self-Governance Governance?: Evaluating the Consistency of Self-Governance Practices on AI in Social Media Applications"
+# ------------- PREPRINTS -------------
+  - title: "Exploring Families' Use and Mediation of Generative AI: A Multi-User Perspective"
+    section: preprint
+    url: "https://arxiv.org/abs/2504.09004"
+    authors: [ "Shirley Zhang", "Dakota Sullivan", "Jennica Li", "Bengisu Cagiltay", "Bilge Mutlu", "Heather Kirkorian", "Kassem Fawaz" ]
+    venue: "Preprint, arXiv:2504.09004"
+    year: 2025
+    description: "We interviewed 12 families about how they use GenAI, how parents mediate their children's use, and what shapes those choices."
+    links:
+      preprint: "https://arxiv.org/abs/2504.09004"
+
+# ------------- WORKSHOP PAPERS AND POSTERS -------------
+  - title: "Is Self-Governance Governance? Evaluating the Consistency of Self-Governance Practices on AI in Social Media Applications"
+    section: workshop
     authors: [ "Jack West","Shirley Zhang",  "Kassem Fawaz", "Suman Banerjee" ]
-    venue: "CHI '25 (Sociotechnical AI Governance: Opportunities and Challenges for HCI)"
+    venue: "CHI '25 Workshop on Sociotechnical AI Governance: Opportunities and Challenges for HCI (STAIG '25)"
     year: 2025
     description: "In this work, we compare the currently deployed models for both Instagram and TikTok to their public statements about internal AI governance practices to see if these models live up to their reported standards. We found that Instagram’s model may exhibit undesirable biases in concepts that their other internal models (eg, DINOv2) may lack. "
     links:
       paper: "https://chi-staig.github.io/papers/submission13.pdf"
 
-# ------------- POSTERS -------------
-  - title: "Exploring Differences Between Parents' Perceptions and Mediation of ChatGPT and Social Media. [Poster Presentation]"
-    authors: [ "Jennica Li", "Bengisu Cagiltay", "Shirley Zhang", "Dakota Sullivan", "Heather Kirkorian", "Bilge, Mutlu", "Kassem Fawaz"]
-    venue: "Digital Media and Developing Minds International Scientific Congress, Washington, D.C"
+  - title: "Exploring Differences Between Parents' Perceptions and Mediation of ChatGPT and Social Media"
+    section: workshop
+    authors: [ "Jennica Li", "Bengisu Cagiltay", "Shirley Zhang", "Dakota Sullivan", "Heather Kirkorian", "Bilge Mutlu", "Kassem Fawaz"]
+    venue: "Poster, 2025 Digital Media and Developing Minds International Scientific Congress, Washington, D.C."
     year: 2025
-#    description: "This Emerging Ideas report explores families’ (parents and their children) uses and gratification for ChatGPT."
-#    links:
-#      paper: "https://onlinelibrary.wiley.com/doi/epdf/10.1111/fare.13171"
-
-# -------------- WORKSHOPS --------------
-
-
-
-  - title: "Zipper: Latency-Tolerant Optimizations for High-Performance Buses"
-    authors: ["Shibo Chen", "Shirley Zhang", "Todd Austin"]
-    venue: "In Proceedings of the To Appear in The Asia and South Pacific Design Automation Conference, Tokyo, Japan (pp. 20-23)."
-    year: 2024
-    description: "As heterogeneous designs take over the world of hardware designs, the data bus plays a vital role in interconnecting hosts and accelerators. While past works have emphasized increasing communication bandwidth for data-hungry workloads, this work focuses on optimizing latency for latency-sensitive acceleration applications."
-    links:
-      paper: "https://dl.acm.org/doi/10.1145/3658617.3697546"
-#      slides: "https://example.com/slides2.pdf"
